@@ -43,4 +43,4 @@ secrets:
     file: ./db_password
 
 volumes:
-  postgres_datai:
+  postgres_data:
